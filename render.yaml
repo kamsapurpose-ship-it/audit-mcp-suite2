@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: audit-mcp-suite
+    runtime: docker
+    plan: starter
+    autoDeploy: true
